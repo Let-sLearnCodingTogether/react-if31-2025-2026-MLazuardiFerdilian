@@ -1,0 +1,7 @@
+@import "tailwindcss";
+
+.bg-image{
+    background-image: url(../images/12.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
